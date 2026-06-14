@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FBF9F6">
+    <title id="siteTitle">Luban Crochet & Beyond | Crochet Fait Main</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- ══ LANGUAGE SWITCHER (2026 EDITION) ══ -->
+    <div class="language-toggle">
+        <button class="lang-toggle-btn active" id="btn-fr" onclick="changeLang('fr')">FR</button>
+        <button class="lang-toggle-btn" id="btn-en" onclick="changeLang('en')">EN</button>
+        <div class="lang-slider"></div>
+    </div>
+
+    <!-- ══ PROFILE SECTION ══ -->
+    <section class="profile-section" id="top">
+        <img src="722384347_17995325903973978_2017109997838241506_n.jpg" alt="Luban Crochet Lifestyle" class="bg-image">
+        <div class="grid-overlay" aria-hidden="true"></div>
+        <div class="noise-overlay" aria-hidden="true"></div>
+        <div class="glow" aria-hidden="true"></div>
+
+        <div class="profile">
+            <img src="IMG_7945.JPG.jpeg" alt="Luban Crochet & Beyond Logo" class="profile-logo">
+            <h1 class="tagline">Luban Crochet & Beyond</h1>
+            <div class="sub-tagline-container">
+                <div class="sub-tagline-track">
+                    <span class="lang-fr">Crochet Fait Main • Cadeaux Personnalisés • Artisanat Intemporel • Qualité Artisanale • Décoration Personnalisée • Mode au Crochet • Créations Uniques • Créé avec Amour • </span>
+                    <span class="lang-en">Handmade Crochet • Custom Gifts • Timeless Craftsmanship • Artisan Quality • Personalized Decor • Crochet Fashion • Unique Creations • Crafted with Love • </span>
+                    <span class="lang-fr">Crochet Fait Main • Cadeaux Personnalisés • Artisanat Intemporel • Qualité Artisanale • Décoration Personnalisée • Mode au Crochet • Créations Uniques • Créé avec Amour • </span>
+                    <span class="lang-en">Handmade Crochet • Custom Gifts • Timeless Craftsmanship • Artisan Quality • Personalized Decor • Crochet Fashion • Unique Creations • Crafted with Love • </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="links">
+            <button class="link-btn link-btn--primary" id="saveContactBtn">
+                <span class="link-btn__label lang-fr">Enregistrer le Contact</span>
+                <span class="link-btn__label lang-en">Save Contact</span>
+            </button>
+            <a href="https://www.instagram.com/lubancrochet" target="_blank" rel="noopener noreferrer" class="link-btn">
+                <span class="link-btn__label">Instagram</span>
+                <span class="link-btn__arrow">↗</span>
+            </a>
+            <a href="https://wa.me/212621725966" target="_blank" rel="noopener noreferrer" class="link-btn">
+                <span class="link-btn__label lang-fr">Réserver via WhatsApp</span>
+                <span class="link-btn__label lang-en">Book via WhatsApp</span>
+                <span class="link-btn__arrow">↗</span>
+            </a>
+        </div>
+
+        <a href="#work" class="scroll-hint">
+            <span class="lang-fr">Explorez Nos Créations</span>
+            <span class="lang-en">Explore Our Creations</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M8 3v10M3 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </a>
+    </section>
+
+    <!-- ══ FEATURED EXPERIENCES ══ -->
+    <section class="content-section" id="work">
+        <div class="section-inner">
+            <p class="section-label lang-fr">Fait Main avec Amour</p>
+            <p class="section-label lang-en">Handcrafted with Love</p>
+            <h2 class="section-title lang-fr">Nos Créations</h2>
+            <h2 class="section-title lang-en">Our Creations</h2>
+
+            <div class="work-grid">
+                <div class="work-card work-card--wide">
+                    <img src="469229382_122164628204305486_4570914594157203377_n.jpg" alt="Crochet Accessories" loading="lazy" decoding="async">
+                    <div class="work-card-meta">
+                        <span class="lang-fr">Accessoires au Crochet</span>
+                        <span class="lang-en">Crochet Accessories</span>
+                        <p class="lang-fr">Des pièces uniques faites à la main pour une beauté quotidienne.</p>
+                        <p class="lang-en">Unique handmade pieces for everyday beauty.</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <img src="470208302_122166535994305486_284598064118265590_n.jpg" alt="Home Decor" loading="lazy" decoding="async">
+                    <div class="work-card-meta">
+                        <span class="lang-fr">Décoration d'Intérieur</span>
+                        <span class="lang-en">Home Decor</span>
+                        <p class="lang-fr">Des créations élégantes au crochet pour votre maison.</p>
+                        <p class="lang-en">Elegant crochet creations for your home.</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <img src="530246320_17959591388973978_7371474564789418221_n.jpg" alt="Custom Gifts" loading="lazy" decoding="async">
+                    <div class="work-card-meta">
+                        <span class="lang-fr">Cadeaux Sur Mesure</span>
+                        <span class="lang-en">Custom Gifts</span>
+                        <p class="lang-fr">Des créations personnalisées réalisées avec soin.</p>
+                        <p class="lang-en">Personalized creations made with care.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ WHAT WE CREATE ══ -->
+    <section class="content-section content-section--dark">
+        <div class="section-inner">
+            <p class="section-label lang-fr">Notre Expertise</p>
+            <p class="section-label lang-en">Our Expertise</p>
+            <h2 class="section-title lang-fr">Ce Que Nous Créons</h2>
+            <h2 class="section-title lang-en">What We Create</h2>
+            <div class="services-grid">
+                <div class="service-item" data-number="01">
+                    <h3 class="lang-fr">Mode au Crochet</h3>
+                    <h3 class="lang-en">Crochet Fashion</h3>
+                    <p class="lang-fr">Écharpes, sacs et accessoires conçus pour le style.</p>
+                    <p class="lang-en">Scarves, bags and accessories crafted for style.</p>
+                </div>
+                <div class="service-item" data-number="02">
+                    <h3 class="lang-fr">Décoration Fait Main</h3>
+                    <h3 class="lang-en">Handmade Decor</h3>
+                    <p class="lang-fr">Des pièces décoratives conçues avec le souci du détail.</p>
+                    <p class="lang-en">Decorative pieces crafted with attention to detail.</p>
+                </div>
+                <div class="service-item" data-number="03">
+                    <h3 class="lang-fr">Cadeaux Personnalisés</h3>
+                    <h3 class="lang-en">Personalized Gifts</h3>
+                    <p class="lang-fr">Des créations uniques pour les moments spéciaux de la vie.</p>
+                    <p class="lang-en">Unique creations for those special life moments.</p>
+                </div>
+                <div class="service-item" data-number="04">
+                    <h3 class="lang-fr">Commandes Spéciales</h3>
+                    <h3 class="lang-en">Custom Orders</h3>
+                    <p class="lang-fr">Des pièces sur mesure créées spécialement pour votre vision.</p>
+                    <p class="lang-en">Bespoke pieces made especially for your vision.</p>
+                </div>
+                <div class="service-item" data-number="05">
+                    <h3 class="lang-fr">Artisanat de Qualité</h3>
+                    <h3 class="lang-en">Artisan Craftsmanship</h3>
+                    <p class="lang-fr">Où chaque point raconte une histoire de dévouement.</p>
+                    <p class="lang-en">Where every stitch tells a story of dedication.</p>
+                </div>
+                <div class="service-item" data-number="06">
+                    <h3 class="lang-fr">Au-delà du Crochet</h3>
+                    <h3 class="lang-en">Beyond Crochet</h3>
+                    <p class="lang-fr">Des pièces créatives inspirées par la tradition et l'élégance.</p>
+                    <p class="lang-en">Creative pieces inspired by tradition and elegance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ QUOTE SECTION ══ -->
+    <section class="quote-section">
+        <div class="section-inner">
+            <h2 class="quote-text lang-fr">Fait à la main.<br>Fait avec <em>AMOUR</em>.<br>Fait pour durer.</h2>
+            <h2 class="quote-text lang-en">Made by hand.<br>Made with <em>LOVE</em>.<br>Made to last.</h2>
+            <p class="quote-sub lang-fr">Artisanat Intemporel. Créations personnalisées.</p>
+            <p class="quote-sub lang-en">Timeless Craftsmanship. Personalized creations.</p>
+        </div>
+    </section>
+
+    <!-- ══ GALLERY ══ -->
+    <section class="content-section">
+        <div class="section-inner">
+            <p class="section-label lang-fr">Galerie</p>
+            <p class="section-label lang-en">Gallery</p>
+            <h2 class="section-title lang-fr">Univers Visuel</h2>
+            <h2 class="section-title lang-en">Visual Universe</h2>
+            <div class="work-grid">
+                <div class="work-card"><img src="537747731_17960822474973978_8390309464135330833_n.jpg" alt="Sacs / Bags" loading="lazy"></div>
+                <div class="work-card"><img src="683543774_17989909952973978_6545673779293311612_n.jpg" alt="Peluches / Plushies" loading="lazy"></div>
+                <div class="work-card work-card--wide"><img src="703131696_17992269104973978_8294611012793148651_n.jpg" alt="Fleurs / Flowers" loading="lazy"></div>
+                <div class="work-card"><img src="717993788_17994754016973978_6458302491067573681_n.jpg" alt="Décor / Decor" loading="lazy"></div>
+                <div class="work-card"><img src="722384347_17995325903973978_2017109997838241506_n.jpg" alt="Lifestyle" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ CTA ══ -->
+    <section class="cta-section">
+        <div class="cta-inner">
+            <div class="cta-pill lang-fr">Vous cherchez quelque chose d'unique ?</div>
+            <div class="cta-pill lang-en">Looking for something unique?</div>
+            <h2 class="cta-headline lang-fr">Créons quelque chose de <em>beau</em> ensemble.</h2>
+            <h2 class="cta-headline lang-en">Let's create something <em>beautiful</em> together.</h2>
+            <a href="https://wa.me/212621725966" target="_blank" rel="noopener noreferrer" class="link-btn link-btn--primary link-btn--large">
+                <span class="link-btn__label lang-fr">Réserver via WhatsApp</span>
+                <span class="link-btn__label lang-en">Book via WhatsApp</span>
+            </a>
+            <div class="cta-contact">
+                <p>+212 621 72 59 66</p>
+                <a href="mailto:info@lubancrochet.com">info@lubancrochet.com</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer class="site-footer">
+        <img src="IMG_7945.JPG.jpeg" alt="Luban Crochet & Beyond Logo" class="footer-logo">
+        <p>&copy; 2026 Luban Crochet & Beyond. <span class="lang-fr">Tous droits réservés.</span><span class="lang-en">All rights reserved.</span></p>
+    </footer>
+
+    <!-- ══ BACK TO TOP ══ -->
+    <button id="backToTop" title="Top">
+        <svg width="20" height="20" viewBox="0 0 16 16" fill="none">
+            <path d="M8 13V3M3 8l5-5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+</body>
+</html>
